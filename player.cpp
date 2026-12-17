@@ -15,15 +15,19 @@ void player::printStats() {
 void player::addScore(int x) {
     score += x;
 }
-void player::changeHealth(int x){
+
+void player::changeHealth(int x) {
     health += x;
 }
-void player::addItem(string item){
+
+void player::addItem(string item) {
     inventory.push_back(item);
 }
-int player::getHealth(){
+
+int player::getHealth() {
     return health;
 }
+
 int player::getScore() {
     return score;
 }
